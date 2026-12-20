@@ -275,6 +275,8 @@ This repository is a collection of multiple nutrition education resources, AI sk
 
 Nutrition guidelines, public documents, books, papers, and third-party source materials remain subject to their original publishers’ rights and citation requirements.
 
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms. See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for component boundaries.
+
 ---
 
 ## Citation / Attribution

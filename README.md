@@ -380,11 +380,10 @@ Wang Runyuan. Nutrition Assistants: Evidence-informed nutrition education and AI
 
 ## 📜 许可 · License
 
-本项目为公益开源，采用 **MIT 许可证**：
+本项目原创且有权授权的内容采用 **MIT + NO CLAUDE（MITNC-1.0）**，详见 [LICENSE](LICENSE)。除协议明确排除的主体及用途外，允许学习、研究、修改、分发和商业使用，须遵守署名及下游许可条款。第三方材料及既有版本的已授许可不受影响。
 
-- ✅ **随意使用**：学习、研究、转载、二次创作、**商用也可以** —— 保留原作者署名（王润圆 Runyuan Wang）就好啦 💛
-- 🌱 开源是为了帮助更多的人。
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)**, subject to [LICENSE](LICENSE). This is source-available, not OSI-approved open source. Third-party materials and rights already granted under earlier versions retain their existing terms.
 
-This project is public-welfare open source under the **MIT License** — free for anything, **including commercial use**; just keep the original credit ("Runyuan Wang") 💛
+© 2026 王润圆 Runyuan Wang · MITNC-1.0
 
-© 2026 王润圆 Runyuan Wang · MIT License
+具体保留组件与第三方边界见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。 See [license scope](LICENSE-SCOPE.md) for preserved components.
